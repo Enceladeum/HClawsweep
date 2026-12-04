@@ -13,7 +13,7 @@
     <Nullable>enable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <Platforms>x64</Platforms>
-    <Version>0.1.1.0</Version>
+    <Version>0.1.1.1</Version>
 
     <!--
       Manifest metadata lives HERE, not in a hand-written .json. The Dalamud.NET.Sdk
@@ -25,7 +25,7 @@
     <Name>Cosmic Claw</Name>
     <InternalName>HClawsweep</InternalName>
     <Author>The Enceladeum</Author>
-    <AssemblyVersion>0.1.1.0</AssemblyVersion>
+    <AssemblyVersion>0.1.1.1</AssemblyVersion>
     <Punchline>Haha claw goes whoosh</Punchline>
     <Description>Play the Cosmic Predator's Magitek Claw Sweep animation on demand, once or on a loop, while you're riding it. Purely cosmetic and local-only; nothing is sent to the server. Works on both the Cosmic Predator and the standard Magitek Predator. Commands: /clawsweep and /clawsweeploop.</Description>
     <RepoUrl>https://github.com/Enceladeum/HClawsweep</RepoUrl>
